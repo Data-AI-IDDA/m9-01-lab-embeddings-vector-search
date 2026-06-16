@@ -2,3 +2,6 @@ google-genai
 numpy
 # Local, keyless fallback for embeddings (optional):
 sentence-transformers
+numpy
+google-generativeai
+python-dotenv
