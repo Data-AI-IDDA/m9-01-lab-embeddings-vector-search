@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# sentence-transformers downloads its model cache here
+.cache/
