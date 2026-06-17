@@ -1,4 +1,7 @@
-google-genai
-numpy
-# Local, keyless fallback for embeddings (optional):
-sentence-transformers
+numpy>=1.26
+
+# Primary embedding backend (free Gemini key from Unit 8)
+google-genai>=0.3.0
+
+# Keyless local fallback -- only needed if you don't want to use an API key
+sentence-transformers>=3.0.0
