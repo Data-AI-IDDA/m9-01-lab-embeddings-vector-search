@@ -1,0 +1,18 @@
+# Environment / secrets
+.env
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local model caches (do not commit downloaded model files)
+.cache/
+huggingface/
+models/
+*.safetensors
+*.bin

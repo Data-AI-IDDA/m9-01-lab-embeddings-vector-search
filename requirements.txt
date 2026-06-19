@@ -1,4 +1,7 @@
-google-genai
 numpy
-# Local, keyless fallback for embeddings (optional):
+pandas
+# Local, keyless embedding model used by this notebook:
 sentence-transformers
+jupyter
+# Kept from the original repo (NOT used in this lab; Gemini is disabled):
+google-genai
